@@ -10,7 +10,7 @@ A high-impact, animated landing page inspired by the Monster Energy brand. Craft
 ## 🚀 Live Demo
 
 Experience the live version here:  
-🔗 [https://monster-energy.aopv.dev](https://monster-energy.aopv.dev)
+🔗 [https://monster-energy.apoorvdarshan.com](https://monster-energy.apoorvdarshan.com)
 
 ## 🛠️ Technologies Used
 
@@ -32,7 +32,7 @@ Experience the live version here:
 
 ## 📬 Connect
 
-Created by [Apoorv Darshan](https://github.com/aopv)  
+Created by [Apoorv Darshan](https://github.com/apoorvdarshan)  
 Open to feedback, forks, and improvements!
 
 ---
