@@ -6,14 +6,20 @@
 
 body,
 html {
-  height: 100%;
   font-family: "Anton", sans-serif;
-  overflow: hidden;
   background-color: #000;
   color: white;
 }
 
+html {
+  height: 100%;
+}
+
+/* Scroll vertically if the content is ever taller than the screen, instead of
+   cutting it off */
 body {
+  min-height: 100%;
+  overflow-x: hidden;
   background: url("greenflame.gif") no-repeat center center fixed;
   background-size: cover;
 }
@@ -23,13 +29,18 @@ body {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  height: 100vh;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: 40px 20px;
   text-align: center;
   background: rgba(0, 0, 0, 0.6);
 }
 
+/* The can shrinks on short screens so the heading and BUY NOW still fit */
 .content img {
-  max-height: 400px;
+  max-width: 100%;
+  max-height: clamp(160px, calc(100vh - 310px), 400px);
+  max-height: clamp(160px, calc(100svh - 310px), 400px);
   margin-bottom: 20px;
   transition: transform 0.5s ease-in-out;
 }
@@ -39,7 +50,7 @@ body {
 }
 
 h1 {
-  font-size: 4rem;
+  font-size: clamp(2rem, 11vw, 4rem);
   margin-bottom: 10px;
   transition: text-shadow 0.3s;
 }
