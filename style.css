@@ -96,3 +96,14 @@ p:hover {
 .flash {
   animation: flash 1s ease-in-out;
 }
+
+.visits {
+  position: fixed;
+  top: 12px;
+  right: 14px;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  opacity: 0.6;
+  pointer-events: none;
+}
