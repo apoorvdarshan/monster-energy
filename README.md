@@ -1,29 +1,42 @@
-# Monster Energy landing page
+# 🟢 Monster Energy Landing Page
 
-A responsive product page built with HTML, CSS, and vanilla JavaScript. A Monster Energy can sits against animated green flames, with a neon glow on the “Unleash the Beast!” headline.
+A high-impact, animated landing page inspired by the Monster Energy brand. Crafted using HTML, CSS, and JavaScript, this project showcases:
 
-**[Try the live demo](https://monster-energy.apoorvdarshan.com)** · Hover over the can to tilt it. Click **Buy Now** to make the headline glow for one second. The button is a visual demo and never starts a purchase.
+- ⚡ Green fire animation background
+- 🥤 Monster Energy can centerpiece
+- 🗣️ Bold "Unleash the Beast!" call-to-action
+- 📱 Fully responsive design
 
-![Animated preview of the Monster Energy landing page with green flames behind the can](https://github.com/user-attachments/assets/9c5eaab4-1252-4f06-9306-57c19ff671b6)
+## 🚀 Live Demo
 
-## Run locally
+Experience the live version here:  
+🔗 [https://monster-energy.apoorvdarshan.com](https://monster-energy.apoorvdarshan.com)
 
-```sh
-git clone https://github.com/apoorvdarshan/monster-energy.git
-cd monster-energy
-```
+## 🛠️ Technologies Used
 
-Open `index.html` directly in a browser. There's no build step. The flames are bundled with the page, but the can image and the Anton font load from Swiggy and Google Fonts, so you'll need an internet connection for the full design.
+- HTML5
+- CSS3 (Custom Animations)
+- JavaScript (Vanilla)
 
-## Customize the page
+## 📂 Project Structure
 
-| To change | Start here |
-| --- | --- |
-| Can image, headline, or button text | [index.html](index.html) |
-| Can size on short screens, hover effects, or neon glow | [style.css](style.css) |
-| Animated background | Replace [greenflame.gif](greenflame.gif) or change the `body` background in the stylesheet. |
-| Button behavior or visitor counter | [app.js](app.js) |
+- `index.html` – Main HTML file
+- `style.css` – Styling and animations
+- `script.js` – Interactive functionalities
+- `assets/` – Images and media assets
 
-**Hosting a fork?** Update or remove `VISITS_URL` and its counter code before publishing. The counter skips local files and localhost, but other HTTPS hosts will still contact the original site's counter. Replace [CNAME](CNAME) with your own domain or remove it if you're using the default GitHub Pages address.
+## 📸 Preview
 
-Created by [Apoorv Darshan](https://github.com/apoorvdarshan) · [MIT License](LICENSE). Feedback, forks, and improvements are welcome.
+![monsterenergy-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/9c5eaab4-1252-4f06-9306-57c19ff671b6)
+
+
+## 📬 Connect
+
+Created by [Apoorv Darshan](https://github.com/apoorvdarshan)  
+Open to feedback, forks, and improvements!
+
+---
+
+## ⭐ Show Support
+
+Star ⭐ the repo if you found it useful or inspiring!
