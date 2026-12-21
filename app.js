@@ -15,7 +15,7 @@ document.addEventListener("DOMContentLoaded", function () {
 // Runs only on the deployed site and counts this browser at most once a day;
 // if the count can't be loaded, nothing is shown.
 const VISITS_URL = "https://visits.apoorvdarshan.com/v1/monster-energy";
-const VISIT_DAY_KEY = "visit-day";
+const VISIT_DAY_KEY = "monster-energy:visit-day";
 
 function loadVisits(onCount) {
   if (
