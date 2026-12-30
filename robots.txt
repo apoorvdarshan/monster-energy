@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://monster-energy.apoorvdarshan.com/sitemap.xml

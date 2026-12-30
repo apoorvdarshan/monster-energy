@@ -7,10 +7,11 @@ A high-impact, animated landing page inspired by the Monster Energy brand. Craft
 - 🗣️ Bold "Unleash the Beast!" call-to-action
 - 📱 Fully responsive design
 
-## 🚀 Live Demo
+## 🚀 Run it
 
-Experience the live version here:  
-🔗 [https://monster-energy.apoorvdarshan.com/](https://monster-energy.apoorvdarshan.com/)
+There is no hosted version. To see it, clone the repository and open `index.html` in a browser.
+
+This is an unofficial practice project with no affiliation to Monster Energy.
 
 ## 🛠️ Technologies Used
 
